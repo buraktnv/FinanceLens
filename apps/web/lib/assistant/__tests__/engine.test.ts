@@ -40,7 +40,11 @@ describe("projectFire", () => {
     expect(new Date(r.series[0]!.dateISO).getUTCFullYear()).toBeGreaterThan(2000);
     const a = new Date(r.series[3]!.dateISO);
     const b = new Date(r.series[4]!.dateISO);
-    expect((b.getTime() - a.getTime()) / 86_400_000).toBeCloseTo(30.44, 0);
+    const days = (b.getTime() - a.getTime()) / 86_400_000;
+    expect(days).toBeGreaterThanOrEqual(28);
+    expect(days).toBeLessThanOrEqual(31);
+    expect(b.getUTCDate()).toBe(1);
+    expect(b.getUTCMonth()).toBe((a.getUTCMonth() + 1) % 12);
   });
 
   it("marks already-FI when portfolio exceeds the fire number", () => {
