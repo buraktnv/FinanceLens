@@ -2,7 +2,7 @@
 
 # FinanceLens
 
-### Kişisel Finans Takip Uygulaması — Full-Stack Monorepo
+### Personal Finance & Portfolio Tracker — Full-Stack Monorepo
 
 [![CI](https://github.com/buraktnv/FinanceLens/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/buraktnv/FinanceLens/actions/workflows/ci.yml)
 [![Next.js](https://img.shields.io/badge/Next.js_16-black?logo=next.js)](https://nextjs.org/)
@@ -12,8 +12,8 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript_5.9-3178C6?logo=typescript)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React_19-61DAFB?logo=react)](https://react.dev/)
 
-Hisse senetleri, ETF'ler, eurobond, altın, gümüş ve nakit — tek panelden canlı fiyat verisiyle,
-kâr/zarar takibi ve TRY bazında normalize edilmiş net değerle.
+Track stocks, ETFs, eurobonds, gold, silver, and multi-currency cash in one dashboard —
+with live market prices, profit/loss tracking, and FX-normalized net worth.
 
 </div>
 
@@ -26,7 +26,7 @@ kâr/zarar takibi ve TRY bazında normalize edilmiş net değerle.
 - **Cash accounts** — multi-currency balances normalized to TRY via live FX rates
 - **Income & Expenses** — recurring income support, categorized spending with payment-method filters
 - **Dashboard** — net worth, allocation donut, expense-category charts, savings rate, monthly cash flow; every non-TRY amount is FX-normalized and surfaced with staleness `warnings`
-- **AI Finans Asistanı** — floating assistant on every dashboard page: deterministic FIRE projection engine ("ayda 15k biriktirirsem ne zaman özgür olurum?"), what-if scenarios, historical stress tests against a curated TR/US/global crisis dataset, optional LLM-powered narration using your own API key (never stored server-side), **image import** (portfolio statement photo → OCR/vision extraction with review flags) and **chat-based transaction entry** ("5 adet Apple aldım $105.5")
+- **AI Financial Assistant** — floating assistant on every dashboard page featuring a deterministic FIRE projection engine, what-if scenarios, historical stress tests against a curated TR/US/global crisis dataset, optional BYOK LLM narration (API key encrypted client-side, never stored server-side), **image import** (statement photo to OCR/vision extraction with review flags), and **natural-language transaction entry**
 - **Status page** — runway calculation and savings projections across all assets
 - **Demo mode** — run the entire UI on in-memory mock data (`NEXT_PUBLIC_USE_MOCK_DATA=true`), no backend required
 - **Auth** — Supabase JWT with a global `AuthGuard` (all API routes protected by default)
@@ -130,7 +130,7 @@ pnpm check-types   # Type-check all packages
 pnpm test          # Run all tests (Jest for api, Vitest for web)
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for branch conventions and the [AGENTS.md](AGENTS.md) guide for repository layout, environment variables, and codebase conventions.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for branch and contribution conventions.
 
 ## Screenshots
 
@@ -149,10 +149,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for branch conventions and the [AGENTS.md
 | Landing page |
 |--------------|
 | <img src="docs/screenshots/landing.png" alt="Landing page" width="890"> |
-
-## Roadmap
-
-A visual product roadmap is planned at `docs/review/index.html` — coming soon.
 
 ## License
 
